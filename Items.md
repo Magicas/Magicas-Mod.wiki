@@ -1,6 +1,6 @@
 #List Of Items In The Magicas Mod
 
-- [Fire Essence](http://github.com/)
+- [Fire Essence](https://github.com/Magicas/Magicas-Mod/wiki/Fire-Essence)
 - [Water Essence]
 - [Earth Essence]
 - [Air Essence]
